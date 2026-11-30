@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "higgsfield": {
+    "bolt_mcp": {
       "enabled": false
     }
   }
